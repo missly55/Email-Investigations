@@ -64,9 +64,6 @@ The follow-up email provided a link to a participation form hosted on `sweep-inv
 - **Domain:** `sweep-invite[.]digital`
 - **URL:** `hxxps://sweep-invite[.]digital/seas01ep02`
 
-
-## Screenshots
-
 ![VirusTotal URL Analysis](Screenshots/VirusTotal%20URL%20Analysis.png)
 
 ![VirusTotal Domain Analysis](Screenshots/VirusTotal%20Domain%20Analysis.png)
@@ -74,30 +71,6 @@ The follow-up email provided a link to a participation form hosted on `sweep-inv
 ![URLScan.io Results](Screenshots/URLScan.io%20Results.png)
 
 ![Domain Registration Information](Screenshots/Domain%20Registration%20Information.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![Malicious URL](Screenshots/VirusTotal URL Analysis.png)
-
-![Malicious Domain](Screenshots/VirusTotal Domain Analysis.png)
-
-![Malicious URL](Screenshots/ URLScan.io Results.png)
-
-![Malicious URL](Screenshots/Domain Registration Information.png)
 
 
 **Results**
