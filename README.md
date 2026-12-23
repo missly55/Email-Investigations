@@ -10,27 +10,27 @@ Email Investigation #12
 
 **Original Email – Seria.eml**
 
-**Subject:** Seria
-**Sender Display Name:** Mythic Picnic
-**From:** `modash_partners[@]libero[.]it`
-**Return-Path:** `modash_partners[@]libero[.]it`
-**Recipient:** `inquiry[@]mydfir[.]com`
-**Date:** January 20, 2026, 12:38:50 UTC
-**Receiving Mail Server:** `srv7[.]swhc[.]ca`
-**Sending Mail Server:** `213[.]209[.]10[.]18`
-**Originating IP:** `154[.]219[.]17[.]118`
+- **Subject:** Seria
+- **Sender Display Name:** Mythic Picnic
+- **From:** `modash_partners[@]libero[.]it`
+- **Return-Path:** `modash_partners[@]libero[.]it`
+- **Recipient:** `inquiry[@]mydfir[.]com`
+- **Date:** January 20, 2026, 12:38:50 UTC
+- **Receiving Mail Server:** `srv7[.]swhc[.]ca`
+- **Sending Mail Server:** `213[.]209[.]10[.]18`
+- **Originating IP:** `154[.]219[.]17[.]118`
 
 **Follow-up Email – Re Seria.eml**
 
-**Subject:** Re: Seria
-**From:** `collab[.]modash[@]libero[.]it`
-**Return-Path:** `collab[.]modash[@]libero[.]it`
-**Recipient:** `inquiry[@]mydfir[.]com`
-**Date:** January 20, 2026, 14:26:27 CET 
-**Receiving Mail Server:** `srv7[.]swhc[.]ca`
-**Sending Mail Server:** `213[.]209[.]13[.]31`
-**Originating-IP:** `79[.]37[.]102[.]71`
-**URL:** `hxxps://sweep-invite[.]digital/seas01ep02`
+- **Subject:** Re: Seria
+- **From:** `collab[.]modash[@]libero[.]it`
+- **Return-Path:** `collab[.]modash[@]libero[.]it`
+- **Recipient:** `inquiry[@]mydfir[.]com`
+- **Date:** January 20, 2026, 14:26:27 CET 
+- **Receiving Mail Server:** `srv7[.]swhc[.]ca`
+- **Sending Mail Server:** `213[.]209[.]13[.]31`
+- **Originating-IP:** `79[.]37[.]102[.]71`
+- **URL:** `hxxps://sweep-invite[.]digital/seas01ep02`
 
 **Investigation Summary** (What happened)
 
@@ -73,7 +73,7 @@ The follow-up email provided a link to a participation form hosted on `sweep-inv
 
 **Results**
 
-Based on the email's content, which offered financial compensation, requested personal information, and claimed that other YouTubers were participating in the event, along with the results of my analysis, I would classify this email as phishing. URLScan displayed an error indicating too many redirects. I also encountered a suspected phishing warning when trying to access the domain through browser.lol.
+- Based on the email's content, which offered financial compensation, requested personal information, and claimed that other YouTubers were participating in the event, along with the results of my analysis, I would classify this email as phishing. URLScan displayed an error indicating too many redirects. I also encountered a suspected phishing warning when trying to access the domain through browser.lol.
 
 
 **Verdict:** True Positive – Phishing.
