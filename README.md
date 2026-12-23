@@ -1,6 +1,6 @@
 ## Email-Investigations:
 
-Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.
+*Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.*
 
 Reviewed the email headers, sender information, authentication results, URLs, and domain reputation. Also examined a follow-up email requesting participation through an additional link.
 
