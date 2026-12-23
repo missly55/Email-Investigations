@@ -59,8 +59,8 @@ The follow-up email provided a link to a participation form hosted on `sweep-inv
 **Analysis:**  
 
 **Indicators Examined:** 
-**Domain:** `sweep-invite[.]digital`
-**URL:** `hxxps://sweep-invite[.]digital/seas01ep02`
+- **Domain:** `sweep-invite[.]digital`
+- **URL:** `hxxps://sweep-invite[.]digital/seas01ep02`
 
 ![Malicious URL](Screenshots/VirusTotal URL Analysis.png)
 
