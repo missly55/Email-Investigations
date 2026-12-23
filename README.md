@@ -68,7 +68,7 @@ The follow-up email provided a link to a participation form hosted on `sweep-inv
 
 ![VirusTotal Domain Analysis](Screenshots/VirusTotal%20Domain%20Analysis.png)
 
-![URLScan.io Results](Screenshots/URLScan.io%20Results.png)
+![URLScan.io Results](Screenshots/ URLScan.io%20Results.png)
 
 ![Domain Registration Information](Screenshots/Domain%20Registration%20Information.png)
 
