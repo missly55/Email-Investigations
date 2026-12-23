@@ -1,8 +1,7 @@
-## Email-Investigations:
-
-**Investigation Date:** December 22, 2026
 
 # Email #12: MythicPicnic Event Invitation
+
+**Investigation Date:** December 22, 2026
 
 *Email investigation completed as part of my cybersecurity learning through MyDFIR Forge.*
 
